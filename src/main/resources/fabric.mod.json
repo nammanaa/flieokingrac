@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "boatfly",
+  "version": "${version}",
+  "name": "BoatFly",
+  "description": "rebindable toggle key flies the boat you're riding, ctrl forces descend, hard anti-pullback.",
+  "authors": ["kindmops"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.toker.boatfly.BoatflyClient"
+    ]
+  },
+  "mixins": [
+    "boatfly.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
